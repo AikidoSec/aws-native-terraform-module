@@ -21,7 +21,7 @@ locals {
     }
     au = {
       cspm = "arn:aws:iam::881830977366:role/lambda-aws-cloud-findings-ap-southeast-2"
-      ecr  = "arn:aws:iam::881830977366:role/lambda-container-image-scanner-ap-southeast-2"
+      ecr  = "arn:aws:iam::881830977366:role/lambda-container-image-scanner-isolated-role-ap-southeast-2"
       ebs  = "arn:aws:iam::881830977366:role/lambda-aws-ebs-scanner-ap-southeast-2"
     }
   }

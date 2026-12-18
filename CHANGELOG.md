@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.2.1] - 2026-12-18
+
+### Fixed
+
+- Corrected the AU ECR trust policy to use the isolated scanner role in `ap-southeast-2`.
+
 ## [3.2.0] - 2026-07-13
 
 ### Added
